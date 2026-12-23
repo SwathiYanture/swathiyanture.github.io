@@ -1,0 +1,14 @@
+title: Swathi Yanture
+description: Personal website and blog of Swathi Yanture.
+url: "https://swathiyanture.github.io"
+baseurl: ""
+markdown: kramdown
+permalink: /blog/:year/:month/:day/:title/
+exclude:
+  - README.md
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post

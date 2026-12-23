@@ -7,10 +7,13 @@ title: Blog
   {% if site.posts.size > 0 %}
   <ul class="posts">
     {% for post in site.posts %}
-    <li>
+    <li class="post-list-item">
+      {% if post.thumbnail %}<a class="post-thumb-link" href="{{ post.url | relative_url }}" aria-label="{{ post.title | escape }}"><img class="post-thumb" src="{{ post.thumbnail | relative_url }}" alt="" loading="lazy" width="1536" height="865"></a>{% endif %}
+      <div class="post-list-text">
       <a href="{{ post.url | relative_url }}"><h2>{{ post.title | escape }}</h2></a>
       <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
       {% if post.description %}<p>{{ post.description | escape }}</p>{% endif %}
+      </div>
     </li>
     {% endfor %}
   </ul>

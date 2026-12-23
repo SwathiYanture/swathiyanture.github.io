@@ -60,3 +60,13 @@ time { color: var(--muted); font-size: 14px; }
   .home { padding-top: 84px; }
   .name-break { display: initial; }
 }
+
+.post-list-item { display: flex; gap: 24px; align-items: flex-start; }
+.post-thumb-link { flex: 0 0 220px; }
+.post-thumb, .post-hero { display: block; width: 100%; height: auto; border-radius: 8px; }
+.post-hero { margin: 0 0 34px; }
+.post-list-text { flex: 1; min-width: 0; }
+.post-list-text p { color: var(--muted); margin: 8px 0 0; }
+.equation { text-align: center; }
+.equation img { width: min(100%, 400px); }
+@media (max-width: 600px) { .post-list-item { flex-direction: column; gap: 16px; } .post-thumb-link { flex: auto; width: 100%; } }
